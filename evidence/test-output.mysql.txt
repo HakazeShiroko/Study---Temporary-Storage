@@ -1,0 +1,44 @@
+﻿
+   PASS  Tests\Feature\EventCrudTest
+  ✓ organizer index paginates eight events per page                                                              0.64s  
+  ✓ organizer index filters by status and search and keeps the query string                                      0.02s  
+  ✓ organizer create page renders the form                                                                       0.04s  
+  ✓ store creates the event with a generated slug and flashes a message                                          0.05s  
+  ✓ store rejects missing and invalid fields                                                                     0.04s  
+  ✓ store rejects a start date in the past                                                                       0.03s  
+  ✓ store redirects back with old input when validation fails                                                    0.03s  
+  ✓ organizer show lists the latest registrations                                                                0.04s  
+  ✓ edit page is prefilled with the stored values                                                                0.04s  
+  ✓ update saves changes and flashes a message                                                                   0.05s  
+  ✓ update rejects a capacity below the places already taken                                                     0.02s  
+  ✓ destroy deletes the event and cascades to registrations                                                      0.02s  
+  ✓ a get request to the event url shows it and does not delete it                                               0.03s  
+
+   PASS  Tests\Feature\EventPageTest
+  ✓ the event list shows only published and upcoming events                                                      0.05s  
+  ✓ the event list filters by search text                                                                        0.02s  
+  ✓ the event list filters by category                                                                           0.04s  
+  ✓ the event list filters by availability                                                                       0.05s  
+  ✓ the event list reports the number of events found                                                            0.04s  
+  ✓ an unknown filter value is ignored instead of failing                                                        0.04s  
+  ✓ a published event detail shows the stored data                                                               0.03s  
+  ✓ draft and cancelled events are not publicly visible                                                          0.03s  
+  ✓ an unknown event id returns the friendly 404 page                                                            0.04s  
+  ✓ the event route rejects a non numeric identifier                                                             0.03s  
+  ✓ named routes resolve to the expected urls                                                                    0.03s  
+
+   PASS  Tests\Feature\RegistrationIntegrityTest
+  ✓ a valid registration is stored and redirects to the confirmation                                             0.05s  
+  ✓ the confirmation page is not reachable without a session registration                                        0.04s  
+  ✓ a duplicate registration for the same event is rejected                                                      0.03s  
+  ✓ the same email can register for a different event                                                            0.03s  
+  ✓ a full event is rejected even when the form is posted directly                                               0.05s  
+  ✓ a cancelled event is rejected                                                                                0.04s  
+  ✓ the registration transaction rolls back when a later step fails                                              0.03s  
+  ✓ the database unique index blocks a duplicate that bypasses the service                                       0.03s  
+  ✓ the foreign key blocks a registration for a missing event                                                    0.03s  
+  ✓ a json request gets a 422 with the field errors                                                              0.04s  
+
+  Tests:    34 passed (123 assertions)
+  Duration: 2.15s
+

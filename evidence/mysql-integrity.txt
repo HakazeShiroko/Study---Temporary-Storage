@@ -1,0 +1,36 @@
+=== MySQL 8.4.6 / campus_events / runtime account campus_app (SELECT, INSERT, UPDATE, DELETE only) ===
+
+--- duplicate registration (unique index) ---
+mysql.exe : ERROR 1062 (23000) at line 1: Duplicate entry '1-student-1-001@campus.example.edu' for key 'registrations.r
+egistrations_event_id_email_unique'
+所在位置 行:8 字符: 12
++ $lines += (& $mysql @c -e "INSERT INTO registrations (event_id,name,e ...
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR 1062 (230...d_email_unique':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+--- registration for a missing event (foreign key) ---
+mysql.exe : ERROR 1452 (23000) at line 1: Cannot add or update a child row: a foreign key constraint fails (`campus_eve
+nts`.`registrations`, CONSTRAINT `registrations_event_id_foreign` FOREIGN KEY (`event_id`) REFERENCES `events` (`id`) O
+N DELETE CASCADE)
+所在位置 行:10 字符: 12
++ $lines += (& $mysql @c -e "INSERT INTO registrations (event_id,name,e ...
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR 1452 (230...DELETE CASCADE):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+--- cascade delete, rolled back so the seeded data survives ---
+before_delete
+40
+after_delete
+0
+after_rollback
+40
+
+--- DDL as the runtime account (expected: denied) ---
+mysql.exe : ERROR 1142 (42000) at line 1: CREATE command denied to user 'campus_app'@'localhost' for table 'ddl_probe'
+所在位置 行:14 字符: 12
++ $lines += (& $mysql @c -e "CREATE TABLE ddl_probe (id INT);" 2>&1 | O ...
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR 1142 (420...ble 'ddl_probe':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError

@@ -1,0 +1,15 @@
+﻿id	title	capacity	status
+1	Sunrise Hackathon	120	published
+2	Autumn Careers Fair	200	published
+3	Courtyard Music Night	150	published
+4	Robotics Lab Open Day	60	published
+5	Research Poster Session	80	published
+6	Startup Pitch Night	100	published
+7	Film Society Marathon	90	published
+8	Campus 5K Fun Run	300	published
+9	Language Exchange Café	40	published
+10	Library Study Skills Workshop	50	published
+11	Volunteer Fair	120	published
+12	Winter Concert	400	published
+13	Spring Orientation	500	draft
+14	Outdoor Cinema Night	200	cancelled

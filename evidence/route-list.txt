@@ -1,0 +1,15 @@
+﻿
+  GET|HEAD        / ............................................................. events.index › EventController@index
+  GET|HEAD        events/{event} .................................................. events.show › EventController@show
+  GET|HEAD        organizer/events ........................... organizer.events.index › OrganizerEventController@index
+  POST            organizer/events ........................... organizer.events.store › OrganizerEventController@store
+  GET|HEAD        organizer/events/create .................. organizer.events.create › OrganizerEventController@create
+  GET|HEAD        organizer/events/{event} ..................... organizer.events.show › OrganizerEventController@show
+  PUT|PATCH       organizer/events/{event} ................. organizer.events.update › OrganizerEventController@update
+  DELETE          organizer/events/{event} ............... organizer.events.destroy › OrganizerEventController@destroy
+  GET|HEAD        organizer/events/{event}/edit ................ organizer.events.edit › OrganizerEventController@edit
+  POST            registrations ................................... registrations.store › RegistrationController@store
+  GET|HEAD        registrations/confirmation ........ registrations.confirmation › RegistrationController@confirmation
+
+                                                                                                   Showing [11] routes
+

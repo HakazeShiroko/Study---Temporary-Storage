@@ -1,0 +1,157 @@
+{
+  "base": "http://127.0.0.1:8125",
+  "steps": [
+    {
+      "step": "public-list",
+      "cards": 12,
+      "resultText": "Showing 12 of 12 events.",
+      "firstLink": "http://127.0.0.1:8125/events/1",
+      "badges": [
+        "Open",
+        "Almost full",
+        "Open",
+        "Open",
+        "Open",
+        "Open",
+        "Open",
+        "Open",
+        "Full",
+        "Almost full",
+        "Open",
+        "Open"
+      ],
+      "shot": "01-public-list-1280px.png"
+    },
+    {
+      "step": "event-detail",
+      "h1": "Sunrise Hackathon",
+      "places": "73 of 120",
+      "form": true,
+      "shot": "02-event-detail-1280px.png"
+    },
+    {
+      "step": "registration-confirmed",
+      "path": "/registrations/confirmation",
+      "reference": "REG-00961",
+      "email": "aisha.rahman+1796637998658@campus.edu",
+      "shot": "03-confirmation-1280px.png"
+    },
+    {
+      "step": "organizer-index",
+      "rows": 8,
+      "total": "14 events, 8 per page.",
+      "paginated": true,
+      "shot": "04-organizer-index-1280px.png"
+    },
+    {
+      "step": "create-validation",
+      "summary": "The event was not saved. Check the highlighted fields. Give the event a title. Describe the event for visitors. The venue field is required.",
+      "invalidFields": [
+        "title",
+        "description",
+        "venue"
+      ],
+      "shot": "05-create-validation-1280px.png"
+    },
+    {
+      "step": "created",
+      "path": "/organizer/events/17",
+      "title": "Design Systems Workshop",
+      "flash": "Event \"Design Systems Workshop\" created.",
+      "shot": "06-organizer-show-new-1280px.png"
+    },
+    {
+      "step": "updated",
+      "path": "/organizer/events/17",
+      "title": "Design Systems Workshop (evening)",
+      "flash": "Event \"Design Systems Workshop (evening)\" updated.",
+      "capacity": "55 places",
+      "shot": "07-organizer-updated-1280px.png"
+    },
+    {
+      "step": "delete-modal",
+      "shot": "08-delete-confirmation-1280px.png"
+    },
+    {
+      "step": "deleted",
+      "flash": "Event \"Design Systems Workshop (evening)\" and its registrations were deleted.",
+      "stillListed": false,
+      "shot": "09-deleted-1280px.png"
+    },
+    {
+      "step": "full-event-rejected",
+      "option": "Language Exchange Café - Thu 11 Feb, 17:00 (full)",
+      "messages": [
+        "This event is full. Email the organiser to join the waitlist."
+      ],
+      "path": "/",
+      "shot": "10-full-event-error-1280px.png"
+    },
+    {
+      "step": "mobile",
+      "pageOverflow": 0,
+      "cardsPerRow": 1,
+      "shot": "11-public-list-360px.png"
+    }
+  ],
+  "console": [],
+  "exceptions": [],
+  "http": [
+    {
+      "url": "http://127.0.0.1:8125/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/events/1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/registrations/confirmation",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events/create",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events/create",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events/17",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events/17/edit",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events/17",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/organizer/events",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8125/",
+      "status": 200
+    }
+  ]
+}
