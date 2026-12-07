@@ -1,0 +1,94 @@
+{
+  "base": "http://127.0.0.1:8126",
+  "checks": {
+    "boot": {
+      "counter": "0/120",
+      "moduleScript": [
+        "app-CC6PtaY0.js"
+      ],
+      "cards": 12
+    },
+    "searchFilter": {
+      "visible": 1,
+      "count": "Showing 1 of 12 events.",
+      "live": "1 of 12 events match the current filters."
+    },
+    "combinedFilter": {
+      "visible": 0,
+      "count": "Showing 0 of 12 events.",
+      "live": "No events match the current filters."
+    },
+    "reset": {
+      "visible": 12,
+      "values": [
+        "",
+        "",
+        ""
+      ],
+      "count": "Showing 12 of 12 events."
+    },
+    "availabilitySuccess": {
+      "option": "Sunrise Hackathon - Sat 12 Dec, 09:00",
+      "state": "success",
+      "message": "72 of 120 places left for Sunrise Hackathon."
+    },
+    "availabilityFull": {
+      "state": "empty",
+      "message": "Language Exchange Café is full. Email the organiser to join the waitlist."
+    },
+    "availability404": {
+      "state": "error",
+      "message": "This event is no longer available. Choose the event again to retry."
+    },
+    "availabilityLoading": {
+      "state": "loading",
+      "message": "Checking how many places are left…"
+    },
+    "availabilitySlowRecovered": {
+      "state": "success",
+      "message": "72 of 120 places left for Sunrise Hackathon."
+    },
+    "rapidSelection": {
+      "message": "138 of 150 places left for Courtyard Music Night.",
+      "selected": "Courtyard Music Night - Fri 18 Dec, 19:30"
+    },
+    "formEnhancements": {
+      "counter": "5/120",
+      "attendanceDetail": "The stream link is emailed 24 hours before the event and the",
+      "emailHint": "Include an @ and a domain, for example name@campus.edu."
+    },
+    "errorFocus": {
+      "activeIsSummary": true,
+      "activeId": "validation-summary",
+      "message": "Check the highlighted fields and try again. Enter a valid email address, for example name@campus.edu."
+    },
+    "json422": {
+      "status": 422,
+      "errorKeys": [
+        "name",
+        "email",
+        "attendance_mode",
+        "terms"
+      ]
+    },
+    "availability500": {
+      "state": "error",
+      "message": "The server could not answer (500). Choose the event again to retry."
+    },
+    "noJavaScript": {
+      "cards": 3,
+      "hiddenByModule": 0,
+      "counter": "0/120",
+      "count": "Showing 3 of 12 events.",
+      "categories": [
+        "culture"
+      ]
+    },
+    "mobile": {
+      "pageOverflow": 0,
+      "cardsPerRow": 1
+    }
+  },
+  "console": [],
+  "exceptions": []
+}
