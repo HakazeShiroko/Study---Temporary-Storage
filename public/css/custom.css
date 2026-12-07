@@ -1,0 +1,40 @@
+/* Lab 2 custom CSS: brand colour, focus visibility, spacing. 40 lines, no broad overrides. */
+:root {
+  --brand-ink: #0a2c46;
+  --brand-teal: #0f766e;
+  --brand-teal-dark: #0b5f59;
+  --brand-paper: #eef4f8;
+}
+
+body { background-color: var(--brand-paper); }
+
+.portal-header { background-color: var(--brand-ink); }
+.portal-header .navbar-brand,
+.portal-header .nav-link { color: #f8fafc; }
+.portal-header .nav-link:hover,
+.portal-header .nav-link.active { color: #a5f3fc; }
+a:focus-visible,
+.btn:focus-visible,
+.form-control:focus-visible,
+.form-select:focus-visible,
+.navbar-toggler:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--brand-teal);
+  outline-offset: 2px;
+}
+.portal-header :focus-visible { outline-color: #a5f3fc; }
+
+.btn-brand {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: var(--brand-teal);
+  --bs-btn-border-color: var(--brand-teal);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--brand-teal-dark);
+  --bs-btn-hover-border-color: var(--brand-teal-dark);
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: var(--brand-teal-dark);
+  --bs-btn-active-border-color: var(--brand-teal-dark);
+  --bs-btn-focus-shadow-rgb: 15, 118, 110;
+}
+
+.section-space { padding-block: 3rem; }

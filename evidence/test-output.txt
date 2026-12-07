@@ -1,0 +1,20 @@
+﻿
+   PASS  Tests\Feature\EventPageTest
+  ✓ events index returns 200 and lists every event                                                               0.18s  
+  ✓ known event detail returns 200                                                                               0.01s  
+  ✓ unknown event detail returns the friendly 404 page                                                           0.02s  
+  ✓ event route rejects a non numeric identifier                                                                 0.01s  
+  ✓ named routes resolve to the expected urls                                                                    0.01s  
+  ✓ registration form posts to the named route with a csrf token                                                 0.02s  
+  ✓ invalid registration redirects back with field errors                                                        0.02s  
+  ✓ invalid registration never reaches the confirmation page                                                     0.02s  
+  ✓ invalid submission preserves old input and shows messages                                                    0.02s  
+  ✓ registration rejects an event outside the catalogue                                                          0.02s  
+  ✓ terms must be accepted                                                                                       0.02s  
+  ✓ valid registration shows the confirmation page                                                               0.02s  
+  ✓ confirmation escapes user supplied values                                                                    0.01s  
+  ✓ registration endpoint rejects get requests                                                                   0.53s  
+
+  Tests:    14 passed (47 assertions)
+  Duration: 1.24s
+

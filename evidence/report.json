@@ -1,0 +1,104 @@
+{
+  "base": "http://127.0.0.1:8123",
+  "steps": [
+    {
+      "step": "index",
+      "title": "Upcoming events | SSW3308 Lab 3",
+      "h1": "Campus Events Portal",
+      "cards": 3,
+      "badges": [
+        "Open",
+        "Almost full",
+        "Waitlist"
+      ],
+      "formAction": "http://127.0.0.1:8123/registrations",
+      "csrf": true,
+      "shot": "01-events-index-1280px.png"
+    },
+    {
+      "step": "detail",
+      "h1": "Autumn Careers Fair",
+      "preselectedEvent": "2",
+      "rows": 5,
+      "shot": "02-event-detail-1280px.png"
+    },
+    {
+      "step": "unknown-event",
+      "title": "Event not found | SSW3308 Lab 3",
+      "h1": "We could not find that event",
+      "links": 2,
+      "shot": "03-unknown-event-404.png"
+    },
+    {
+      "step": "server-validation",
+      "path": "/",
+      "summary": true,
+      "messages": [
+        "Enter a valid email address, for example name@campus.edu."
+      ],
+      "invalidFields": [
+        "email"
+      ],
+      "preservedName": "Aisha Rahman",
+      "emailAriaInvalid": "true",
+      "shot": "04-validation-errors-1280px.png"
+    },
+    {
+      "step": "confirmation",
+      "path": "/registrations",
+      "h1": "Registration confirmed",
+      "values": [
+        "Aisha Rahman",
+        "aisha.rahman@campus.edu",
+        "Autumn Careers Fair - Tuesday 28 October, 11:00",
+        "Great Hall, North Campus",
+        "In person on campus"
+      ],
+      "statusRole": true,
+      "shot": "05-confirmation-1280px.png"
+    },
+    {
+      "step": "mobile",
+      "pageOverflow": 0,
+      "cardsPerRow": 1,
+      "shot": "06-events-index-360px.png"
+    }
+  ],
+  "console": [
+    {
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "exceptions": [],
+  "http": [
+    {
+      "url": "http://127.0.0.1:8123/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8123/events/2",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8123/events/999",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8123/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8123/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8123/registrations",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8123/",
+      "status": 200
+    }
+  ]
+}

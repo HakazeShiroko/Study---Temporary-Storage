@@ -1,0 +1,7 @@
+﻿
+  GET|HEAD   / .................................................................. events.index › EventController@index
+  GET|HEAD   events/{event} ....................................................... events.show › EventController@show
+  POST       registrations ........................................ registrations.store › RegistrationController@store
+
+                                                                                                    Showing [3] routes
+
