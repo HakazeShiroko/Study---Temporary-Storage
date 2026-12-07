@@ -1,4 +1,4 @@
-# Campus Events Portal 鈥?SSW3308 Web Development
+# Campus Events Portal — SSW3308 Web Development
 
 Coursework repository for the SSW3308 / SSE3308 web development labs. Each laboratory lives on its
 own branch, with that lab's project at the repository root.
@@ -13,15 +13,15 @@ own branch, with that lab's project at the repository root.
 ## Getting a branch
 
 ```bash
-git clone <repository-url>
-cd <repository>
+git clone https://github.com/HakazeShiroko/Study---Temporary-Storage.git
+cd Study---Temporary-Storage
 git switch lab5                 # or lab2 / lab3 / lab4
 ```
 
 ## Running each lab
 
-- `lab2` 鈥?open `index.html`, or serve the folder with any static server.
-- `lab3` / `lab4` / `lab5` 鈥?Laravel projects:
+- `lab2` — open `index.html`, or serve the folder with any static server.
+- `lab3` / `lab4` / `lab5` — Laravel projects:
 
 ```bash
 composer install
@@ -32,7 +32,8 @@ php artisan serve
 
 - `lab4` and `lab5` also need MySQL and the migration account described in their README
   (`php artisan migrate:fresh --seed --database=mysql_migrator`).
-- `lab5` needs the front-end build once: `pnpm install && pnpm run build`.
+- `lab5` needs the front-end build once: `pnpm install && pnpm run build` (the built bundle is
+  committed as well, so the page also works straight after cloning).
 
 Every branch has its own README with versions, commands, task evidence and a test record.
 Secrets are not committed: `.env` stays local and `.env.example` holds placeholders only.
