@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Events Portal prototype for SSW3308 Lab 2: a Bootstrap 5 responsive interface for browsing campus events and registering interest.">
+  <title>Campus Events Portal | SSW3308 Lab 2</title>
+  <!-- Bootstrap 5.3.8 CSS: single import, loaded before the custom sheet. -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable d-inline-block p-3" href="#main">Skip to main content</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg portal-header" data-bs-theme="dark" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="#main">Campus Events</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav"
+                aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle main menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+            <li class="nav-item"><a class="nav-link" href="#register">Register</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section-space" aria-labelledby="page-title">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-9">
+            <p class="text-uppercase small fw-semibold text-body-secondary mb-2">Semester 2 &middot; 2026</p>
+            <h1 id="page-title" class="display-5 fw-bold">Campus Events Portal</h1>
+            <p class="lead mb-4">
+              One place to find this semester's student events, check the schedule and register your
+              interest. Built with semantic HTML, styled with Bootstrap 5 and tested at phone, tablet
+              and desktop widths.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a class="btn btn-brand btn-lg" href="#register">Register your interest</a>
+              <a class="btn btn-outline-secondary btn-lg" href="#events">Browse events</a>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-5">
+          <div class="col-12">
+            <img src="images/campus-events-hero.png" class="img-fluid w-100 rounded-4" width="1600" height="760"
+                 alt="Illustration of the campus skyline at dusk with the library windows lit.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="section-space" aria-labelledby="events-title">
+      <div class="container">
+        <div class="row align-items-end mb-4">
+          <div class="col-lg-8">
+            <h2 id="events-title" class="h1">Events this week</h2>
+            <p class="text-body-secondary mb-0">Three events are open for interest this week. Places are released in order of registration.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+            <p class="small text-body-secondary mb-0">Updated 6 October 2026</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="images/event-hackathon.png" class="card-img-top h-auto" width="800" height="450"
+                   alt="Abstract purple grid emblem for the Sunrise Hackathon.">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 card-title mb-0">Sunrise Hackathon</h3>
+                  <span class="badge text-bg-success">Open</span>
+                </div>
+                <p class="card-text text-body-secondary">
+                  A twelve-hour build sprint for teams of two to four. Mentors from the School of Computing
+                  review every project before the 18:00 showcase.
+                </p>
+                <ul class="list-unstyled small text-body-secondary mb-3">
+                  <li><strong>When:</strong> Friday 24 October, 09:00</li>
+                  <li><strong>Where:</strong> Engineering Hub, Level 3</li>
+                  <li><strong>Places:</strong> 40 of 120 remaining</li>
+                </ul>
+                <a class="btn btn-brand mt-auto stretched-link" href="#register">Register interest</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="images/event-careers.png" class="card-img-top h-auto" width="800" height="450"
+                   alt="Abstract amber diamond emblem for the Autumn Careers Fair.">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 card-title mb-0">Autumn Careers Fair</h3>
+                  <span class="badge text-bg-warning">Almost full</span>
+                </div>
+                <p class="card-text text-body-secondary">
+                  Twenty-four employers, portfolio reviews and a short interview clinic. Bring two printed
+                  copies of your CV if you want a same-day review.
+                </p>
+                <ul class="list-unstyled small text-body-secondary mb-3">
+                  <li><strong>When:</strong> Tuesday 28 October, 11:00</li>
+                  <li><strong>Where:</strong> Great Hall, North Campus</li>
+                  <li><strong>Places:</strong> 8 of 200 remaining</li>
+                </ul>
+                <a class="btn btn-brand mt-auto stretched-link" href="#register">Register interest</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="images/event-music.png" class="card-img-top h-auto" width="800" height="450"
+                   alt="Abstract green wave emblem for the Courtyard Music Night.">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 card-title mb-0">Courtyard Music Night</h3>
+                  <span class="badge text-bg-secondary">Waitlist</span>
+                </div>
+                <p class="card-text text-body-secondary">
+                  Three student bands, a low-volume acoustic set and food stalls. Capacity is capped by the
+                  courtyard licence, so entry is waitlisted once full.
+                </p>
+                <ul class="list-unstyled small text-body-secondary mb-3">
+                  <li><strong>When:</strong> Thursday 30 October, 19:30</li>
+                  <li><strong>Where:</strong> East Courtyard</li>
+                  <li><strong>Places:</strong> Waitlist only</li>
+                </ul>
+                <a class="btn btn-brand mt-auto stretched-link" href="#register">Join the waitlist</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section-space" aria-labelledby="schedule-title">
+      <div class="container">
+        <h2 id="schedule-title" class="h1 mb-3">Schedule</h2>
+        <p class="text-body-secondary">On the day, sessions run to this timetable. Scroll the table sideways on a narrow screen; the rest of the page never scrolls horizontally.</p>
+        <div class="table-responsive" role="region" aria-labelledby="schedule-title" tabindex="0">
+          <table class="table table-striped table-hover align-middle">
+            <caption class="small text-body-secondary">Campus Events Portal timetable, semester 2, 2026.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Session</th>
+                <th scope="col">Venue</th>
+                <th scope="col">Access</th>
+                <th scope="col">Places left</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">09:00</th>
+                <td>Team check-in and kit handover</td>
+                <td>Engineering Hub, Level 3</td>
+                <td>Step-free access</td>
+                <td>40</td>
+              </tr>
+              <tr>
+                <th scope="row">11:00</th>
+                <td>Employer stands open</td>
+                <td>Great Hall, North Campus</td>
+                <td>Step-free access, hearing loop</td>
+                <td>8</td>
+              </tr>
+              <tr>
+                <th scope="row">13:30</th>
+                <td>Portfolio and CV review clinic</td>
+                <td>North Campus, Room 1.14</td>
+                <td>Quiet room available</td>
+                <td>12</td>
+              </tr>
+              <tr>
+                <th scope="row">16:00</th>
+                <td>Hackathon demo showcase</td>
+                <td>Engineering Hub, Atrium</td>
+                <td>Step-free access</td>
+                <td>60</td>
+              </tr>
+              <tr>
+                <th scope="row">19:30</th>
+                <td>Student band sets</td>
+                <td>East Courtyard</td>
+                <td>Assisted entry on request</td>
+                <td>Waitlist</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="section-space" aria-labelledby="register-title">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="card shadow-sm">
+              <div class="card-body p-4">
+                <h2 id="register-title" class="h1 mb-1">Register your interest</h2>
+                <p class="text-body-secondary">We only use these details to allocate places and to contact you about the event you selected.</p>
+
+                <form id="registrationForm" class="row g-3" novalidate>
+                  <div class="col-md-6">
+                    <label class="form-label" for="fullName">Full name</label>
+                    <input class="form-control" id="fullName" name="fullName" type="text"
+                           autocomplete="name" required minlength="2">
+                    <div class="invalid-feedback">Enter your full name, at least two characters.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">Campus email</label>
+                    <input class="form-control" id="email" name="email" type="email"
+                           autocomplete="email" required placeholder="name@campus.edu">
+                    <div class="invalid-feedback">Enter a valid email address, for example name@campus.edu.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="eventId">Event</label>
+                    <select class="form-select" id="eventId" name="eventId" required>
+                      <option value="">Choose an event</option>
+                      <option value="sunrise-hackathon">Sunrise Hackathon - Friday 24 October</option>
+                      <option value="autumn-careers-fair">Autumn Careers Fair - Tuesday 28 October</option>
+                      <option value="courtyard-music-night">Courtyard Music Night - Thursday 30 October</option>
+                    </select>
+                    <div class="invalid-feedback">Choose the event you want to attend.</div>
+                  </div>
+
+                  <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                    <button class="btn btn-brand btn-lg" type="submit">Register interest</button>
+                    <span class="small text-body-secondary">A link to your student record is not required for this prototype.</span>
+                  </div>
+                </form>
+
+                <div id="formStatus" class="mt-3" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <aside class="card h-100" aria-labelledby="bring-title">
+              <div class="card-body p-4">
+                <h2 id="bring-title" class="h5">What to bring</h2>
+                <ul class="mb-0">
+                  <li>Student card for entry checks.</li>
+                  <li>A laptop and charger for the hackathon.</li>
+                  <li>Two printed copies of your CV for the careers fair.</li>
+                  <li>Reusable water bottle; the courtyard has refill points.</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portal-header text-white py-4 mt-4">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-8">
+          <p class="mb-1 fw-semibold">Campus Events Portal</p>
+          <p class="mb-0 small">Student prototype for SSW3308 Web Development. Questions: events@campus.edu</p>
+        </div>
+        <div class="col-md-4 text-md-end small">
+          <a class="link-light" href="https://getbootstrap.com/docs/5.3/getting-started/introduction/"
+             target="_blank" rel="noopener">Bootstrap 5.3 documentation</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.8 bundle: single import, includes Popper for the collapse plugin. -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>

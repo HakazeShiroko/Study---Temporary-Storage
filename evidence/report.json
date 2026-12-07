@@ -1,0 +1,290 @@
+{
+  "generatedAt": "2026-10-18T15:09:19.063Z",
+  "page": "file:///D:/Web%20work/Lab2/index.html",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+  "responsive": [
+    {
+      "label": "viewport",
+      "width": 360,
+      "innerWidth": 360,
+      "pageOverflow": 0,
+      "docHeight": 4535,
+      "cardsPerRow": 1,
+      "cardCount": 3,
+      "tableWrapperScroll": [
+        86
+      ],
+      "h1Count": 1,
+      "h2": [
+        "Events this week",
+        "Schedule",
+        "Register your interest",
+        "What to bring"
+      ],
+      "collapsePlugin": true
+    },
+    {
+      "label": "viewport",
+      "width": 768,
+      "innerWidth": 768,
+      "pageOverflow": 0,
+      "docHeight": 3489,
+      "cardsPerRow": 2,
+      "cardCount": 3,
+      "tableWrapperScroll": [
+        0
+      ],
+      "h1Count": 1,
+      "h2": [
+        "Events this week",
+        "Schedule",
+        "Register your interest",
+        "What to bring"
+      ],
+      "collapsePlugin": true
+    },
+    {
+      "label": "viewport",
+      "width": 1280,
+      "innerWidth": 1280,
+      "pageOverflow": 0,
+      "docHeight": 2799,
+      "cardsPerRow": 3,
+      "cardCount": 3,
+      "tableWrapperScroll": [
+        0
+      ],
+      "h1Count": 1,
+      "h2": [
+        "Events this week",
+        "Schedule",
+        "Register your interest",
+        "What to bring"
+      ],
+      "collapsePlugin": true
+    }
+  ],
+  "zoom": [
+    {
+      "label": "zoom-200",
+      "width": 180,
+      "innerWidth": 180,
+      "pageOverflow": 0,
+      "docHeight": 6633,
+      "cardsPerRow": 1,
+      "cardCount": 3,
+      "tableWrapperScroll": [
+        266
+      ],
+      "h1Count": 1,
+      "h2": [
+        "Events this week",
+        "Schedule",
+        "Register your interest",
+        "What to bring"
+      ],
+      "collapsePlugin": true
+    },
+    {
+      "label": "zoom-200",
+      "width": 384,
+      "innerWidth": 384,
+      "pageOverflow": 0,
+      "docHeight": 4541,
+      "cardsPerRow": 1,
+      "cardCount": 3,
+      "tableWrapperScroll": [
+        62
+      ],
+      "h1Count": 1,
+      "h2": [
+        "Events this week",
+        "Schedule",
+        "Register your interest",
+        "What to bring"
+      ],
+      "collapsePlugin": true
+    },
+    {
+      "label": "zoom-200",
+      "width": 640,
+      "innerWidth": 640,
+      "pageOverflow": 0,
+      "docHeight": 4466,
+      "cardsPerRow": 1,
+      "cardCount": 3,
+      "tableWrapperScroll": [
+        0
+      ],
+      "h1Count": 1,
+      "h2": [
+        "Events this week",
+        "Schedule",
+        "Register your interest",
+        "What to bring"
+      ],
+      "collapsePlugin": true
+    }
+  ],
+  "contrast": [
+    {
+      "name": "body text",
+      "ratio": 13.91
+    },
+    {
+      "name": "nav link on navy",
+      "ratio": 13.73
+    },
+    {
+      "name": "brand button label",
+      "ratio": 5.47
+    },
+    {
+      "name": "success badge",
+      "ratio": 4.53
+    },
+    {
+      "name": "warning badge",
+      "ratio": 12.88
+    },
+    {
+      "name": "waitlist badge",
+      "ratio": 4.69
+    }
+  ],
+  "focusOrder": [
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Skip to main content",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "none"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Campus Events",
+      "outline": "solid 3px rgb(165, 243, 252)",
+      "boxShadow": "none"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "text": "",
+      "outline": "solid 3px rgb(165, 243, 252)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Register your interest",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Browse events",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Register interest",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Register interest",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Join the waitlist",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "text": "Campus Events Portal timetable, semester",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "none"
+    },
+    {
+      "tag": "input",
+      "id": "fullName",
+      "text": "",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "input",
+      "id": "email",
+      "text": "",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "select",
+      "id": "eventId",
+      "text": "Choose an event\n                      Su",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "text": "Register interest",
+      "outline": "solid 3px rgb(15, 118, 110)",
+      "boxShadow": "set"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Bootstrap 5.3 documentation",
+      "outline": "solid 3px rgb(165, 243, 252)",
+      "boxShadow": "none"
+    }
+  ],
+  "navbar": {
+    "before": {
+      "expanded": "false",
+      "shown": false,
+      "focusOnToggler": false
+    },
+    "opened": {
+      "expanded": "true",
+      "shown": true,
+      "focusOnToggler": true
+    },
+    "reclosed": {
+      "expanded": "false",
+      "shown": false,
+      "focusOnToggler": true
+    }
+  },
+  "form": {
+    "invalidSubmit": {
+      "validated": true,
+      "feedbackVisible": true,
+      "invalidFields": 3,
+      "focusMovedTo": "fullName",
+      "statusEmpty": true
+    },
+    "validSubmit": {
+      "alertShown": true,
+      "role": "status",
+      "text": "SavedThanks, Aisha Rahman. Your interest in \"Autumn Careers Fair - Tuesday 28 October\" is recorded locally. No data was sent to a server."
+    },
+    "injection": {
+      "elementInjected": false,
+      "shownAsText": true
+    }
+  }
+}
